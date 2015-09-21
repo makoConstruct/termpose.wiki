@@ -1,1 +1,1 @@
-Tutoriae
+[Tutoriae](https://github.com/makoConstruct/termpose/wiki/Introducing-Termpose!-(To-Scala))
