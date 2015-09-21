@@ -53,13 +53,12 @@ As you can see, the typer tries to report every error it can. Rather than just h
 ```scala
 import Termpose.dsl._
 seqAgreeable(int).check("1 2 dogs 3 4").get == Seq(1,2,3,4)
->Some("hogs")
 ```
 
 ```scala
 import Termpose.dsl._
-seq(optional(property("a", string))).check("(a:hogs a:hags b:hors)").get
->Seq(Some("hogs"), Some("hags"), None)
+seq(optional(property("a", string))).check("(a:hogs a:hags b:hors)").get ==
+Seq(Some("hogs"), Some("hags"), None)
 ```
 
 The dsl I have here is already surprising me with its flexibility, however, there's a ways to go yet. Future plans include:
